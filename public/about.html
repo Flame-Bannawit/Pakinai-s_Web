@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>เกี่ยวกับเว็บ & ผู้แต่ง – Dark Pages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js" ></script> <!--การใช้ type="module" ช่วยให้เราสามารถใช้ฟีเจอร์ของ ES6 เช่น import/export ได้ในไฟล์ script.js -->
+</head>
+<body data-page="about">
+  <header>
+    <div class="nav-inner">
+      <div class="logo">
+        <span></span>
+        <div>
+          Dark Pages<br>
+          <small>นิยายสยองขวัญ – แอม ภาคินัย</small>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="books.html">หนังสือทั้งหมด</a></li>
+          <li><a href="about.html" class="active">เกี่ยวกับเว็บ / ผู้แต่ง</a></li>
+          <li><a href="author.html">สมัคร / Login</a></li>
+          <li><a href="account.html">ข้อมูลส่วนตัว</a></li>
+          <li><a href="payment.html">ชำระเงิน</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">เกี่ยวกับ Dark Pages &amp; ผู้แต่ง</h1>
+
+    <div class="about-layout">
+      <!-- Concept เว็บ -->
+      <div class="about-card">
+        <h3 class="about-heading">Concept ของเว็บไซต์</h3>
+        <p class="about-text">
+          Dark Pages ถูกออกแบบให้เป็นตัวอย่างระบบ E-commerce แบบเรียบง่าย
+          สำหรับขายนิยายสยองขวัญของ “แอม ภาคินัย” ผู้แต่งเพียงคนเดียว
+          เพื่อให้ Scope ชัดเจน และโฟกัสที่การออกแบบหน้าเว็บด้วย HTML / CSS / JavaScript
+          <br><br>
+          ฟังก์ชันหลักของเว็บ:
+        </p>
+        <ul class="contact-list">
+          <li>หน้าแสดงนิยายยอดฮิต / หนังสือทั้งหมด</li>
+          <li>ระบบตะกร้าสินค้า + หน้าชำระเงิน (Demo)</li>
+          <li>ระบบสมัครสมาชิก / Login ด้วย <code>localStorage</code></li>
+          <li>หน้าข้อมูลส่วนตัว แสดงข้อมูลที่ผู้ใช้กรอกมา</li>
+        </ul>
+      </div>
+
+      <!-- ผู้แต่ง -->
+      <div class="about-card">
+        <h3 class="about-heading">เกี่ยวกับผู้แต่ง – แอม ภาคินัย</h3>
+        <p class="about-text">
+          (พื้นที่สำหรับใส่ข้อมูลจริงของผู้แต่งในภายหลัง)
+          <br><br>
+          ในเว็บตัวอย่างนี้ เรานำเสนอ “แอม ภาคินัย” ในฐานะนักเขียนนิยายสยองขวัญ
+          ที่เต็มไปด้วยบรรยากาศกดดัน หลอน และสยองขวัญสไตล์ไทย
+          เช่น บ้านเช่า โรงเรียนเก่า หอพัก และสถานที่ใกล้ตัวที่แฝงไปด้วยความลับ
+          <br><br>
+          ผลงานในเว็บนี้ถือเป็นชุดหนังสือที่มีจำนวนจำกัด ไม่มีการพิมพ์เพิ่ม
+          เน้นอารมณ์สะสมสำหรับแฟนตัวจริงของผู้แต่ง
+        </p>
+
+        <h3 class="about-heading" style="margin-top:1rem;">ช่องทางติดตาม / ติดต่อ (สมมติ)</h3>
+        <ul class="contact-list">
+          <li>แฟนเพจแฟนคลับ: <span class="contact-highlight">ชมรมคนอ่าน แอม ภาคินัย</span></li>
+          <li>กลุ่มพูดคุยรีวิว: <span class="contact-highlight">Facebook Group</span></li>
+          <li>ติดต่อสำนักพิมพ์: <span class="contact-highlight">publisher@example.com</span></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Dark Pages – Demo Only
+  </footer>
+</body>
+</html>

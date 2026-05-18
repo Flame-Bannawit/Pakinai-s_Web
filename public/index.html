@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Dark Pages – นิยายสยองขวัญ แอม ภาคินัย</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script> <!--การใช้ type="module" ช่วยให้เราสามารถใช้ฟีเจอร์ของ ES6 เช่น import/export ได้ในไฟล์ script.js -->
+</head>
+<body data-page="home">
+  <header>
+    <div class="nav-inner">
+      <div class="logo">
+        <span></span>
+        <div>
+          Dark Pages<br>
+          <small>นิยายสยองขวัญ – แอม ภาคินัย</small>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">หน้าแรก</a></li>
+          <li><a href="books.html">หนังสือทั้งหมด</a></li>
+          <li><a href="about.html">เกี่ยวกับเว็บ / ผู้แต่ง</a></li>
+          <li><a href="author.html">สมัคร / Login</a></li>
+          <li><a href="account.html">ข้อมูลส่วนตัว</a></li>
+          <li><a href="payment.html">ชำระเงิน</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <h1 class="hero-title">
+          โลกของความสยองที่ถูกปิดตาย<br>
+          <span>รวมผลงานนิยายของ “แอม ภาคินัย”</span>
+        </h1>
+        <p class="hero-sub">
+          คลังนิยายสยองขวัญจากปลายปากกาของผู้เขียนที่จากไปแล้ว
+          ทุกเล่มมีจำนวนจำกัด ไม่มีการพิมพ์เพิ่มอีก
+        </p>
+        <div class="hero-badges">
+          <div class="badge">นิยายขายดีตลอดกาล</div>
+          <div class="badge">ฉบับสะสมสำหรับแฟนตัวจริง</div>
+          <div class="badge">จัดส่งทั่วประเทศไทย</div>
+        </div>
+        <div class="hero-actions hero-actions-main">
+          <a href="books.html" class="btn-primary">ไปดูหนังสือทั้งหมด</a>
+          <a href="payment.html" class="btn-ghost">ดูตะกร้า / ชำระเงิน</a>
+        </div>
+      </div>
+      <div class="hero-card floating">
+        <div class="hero-card-inner">
+          <img src="https://ff.lnwfile.com/5ajo64.jpg" 
+               alt="หนังสือยอดฮิต" class="hero-cover">
+          <div class="hero-book-info">
+            <div class="hero-book-title" id="hero-book-title">ชื่อหนังสือยอดฮิต</div>
+            <div class="hero-book-series" id="hero-book-series">ชุด / ซีรีส์</div>
+            <div class="hero-book-meta">
+              <span class="price-tag" id="hero-book-price">฿0</span>
+              <span class="stock-tag" id="hero-book-stock">คงเหลือ 0 เล่ม</span>
+            </div>
+            <div class="hero-quote">
+              “เมื่อหน้าสุดท้ายถูกเปิดออก ความลับที่ถูกฝังไว้ก็ไม่มีวันปิดกลับไปได้อีก…”
+            </div>
+            <button class="btn-primary stretch add-to-cart" id="hero-buy-btn" data-book-id="">
+              หยิบเล่มนี้ใส่ตะกร้า
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section>
+      <h2 class="section-title">นิยายขายดี</h2>
+      <p class="section-sub">เล่มที่แฟนนิยายตามหา และมักจะหมดก่อนเสมอ</p>
+      <div class="book-grid" id="bestseller-grid"></div>
+    </section>
+
+    <!-- Series -->
+    <section>
+      <h2 class="section-title">นิยายชุด / ซีรีส์ยอดนิยม</h2>
+      <p class="section-sub">อ่านต่อเนื่องหลอนยาว ๆ แบบไม่ต้องพัก</p>
+      <div class="book-grid" id="series-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Dark Pages – ตัวอย่างเว็บ E-commerce ขายผลงานนิยายสยองขวัญของ แอม ภาคินัย (Demo)
+  </footer>
+</body>
+</html>

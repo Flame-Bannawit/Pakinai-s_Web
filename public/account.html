@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ข้อมูลส่วนตัว – Dark Pages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script> <!--การใช้ type="module" ช่วยให้เราสามารถใช้ฟีเจอร์ของ ES6 เช่น import/export ได้ในไฟล์ script.js -->
+</head>
+<body data-page="accountProfile">
+  <header>
+    <div class="nav-inner">
+      <div class="logo">
+        <span></span>
+        <div>
+          Dark Pages<br>
+          <small>นิยายสยองขวัญ – แอม ภาคินัย</small>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="books.html">หนังสือทั้งหมด</a></li>
+          <li><a href="about.html">เกี่ยวกับเว็บ / ผู้แต่ง</a></li>
+          <li><a href="author.html">สมัคร / Login</a></li>
+          <li><a href="account.html" class="active">ข้อมูลส่วนตัว</a></li>
+          <li><a href="payment.html">ชำระเงิน</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">ข้อมูลส่วนตัวของคุณ</h1>
+    <p class="section-sub">
+      แสดงข้อมูลที่ดึงมาจากฐานข้อมูล Firebase
+    </p>
+
+    <div id="profile-not-loggedin" class="about-card" style="display:none;">
+      <h3 class="about-heading">ยังไม่มีการ Login</h3>
+      <p class="about-text">
+        กรุณาไปที่หน้า <a href="author.html" class="contact-highlight">สมัคร / Login</a> เพื่อเข้าสู่ระบบก่อน
+        จากนั้นกลับมาดูข้อมูลส่วนตัวได้ที่หน้านี้อีกครั้ง
+      </p>
+    </div>
+
+    <div id="profile-card" class="about-card" style="display:none;">
+      <h3 class="about-heading">ข้อมูลสมาชิก</h3>
+      <ul class="contact-list">
+        <li><strong>ชื่อผู้ใช้:</strong> <span id="profile-name" class="contact-highlight"></span></li>
+        <li><strong>อีเมล:</strong> <span id="profile-email"></span></li>
+        <li><strong>เบอร์โทรศัพท์:</strong> <span id="profile-phone"></span></li>
+        <li><strong>วันเกิด:</strong> <span id="profile-birth"></span></li>
+        <li><strong>ที่อยู่สำหรับจัดส่ง:</strong> <span id="profile-address"></span></li>
+      </ul>
+
+      <h3 class="about-heading" style="margin-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem;">ประวัติการสั่งซื้อ</h3>
+      <div id="order-history-container">
+        <p class="about-text" id="order-history-loading">กำลังโหลดประวัติการสั่งซื้อ...</p>
+        <div id="order-history-list" style="display:none; margin-top: 1rem;"></div>
+      </div>
+      <p class="about-text mt-1" style="margin-top: 2rem;">
+        * ข้อมูลผู้ใช้และประวัติการสั่งซื้อถูกดึงมาจาก <code>Firebase Firestore</code> แบบ Real-time
+      </p>
+
+      <a href="payment.html" class="btn-primary mt-1">ไปหน้าชำระเงิน</a>
+      
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Dark Pages – Demo Only
+  </footer>
+</body>
+</html>

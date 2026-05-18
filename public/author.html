@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>สมัครสมาชิก / Login – Dark Pages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script> <!--การใช้ type="module" ช่วยให้เราสามารถใช้ฟีเจอร์ของ ES6 เช่น import/export ได้ในไฟล์ script.js -->
+</head>
+<body data-page="author">
+  <header>
+    <div class="nav-inner">
+      <div class="logo">
+        <span></span>
+        <div>
+          Dark Pages<br>
+          <small>นิยายสยองขวัญ – แอม ภาคินัย</small>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="books.html">หนังสือทั้งหมด</a></li>
+          <li><a href="about.html">เกี่ยวกับเว็บ / ผู้แต่ง</a></li>
+          <li><a href="author.html" class="active">สมัคร / Login</a></li>
+          <li><a href="account.html">ข้อมูลส่วนตัว</a></li>
+          <li><a href="payment.html">ชำระเงิน</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">สมัครสมาชิก &amp; เข้าสู่ระบบ</h1>
+    <p class="section-sub">
+      ข้อมูลทั้งหมดถูกเก็บไว้ใน <code>localStorage</code> เท่านั้น ใช้เพื่อสาธิตการทำงาน (ไม่ใช่ระบบจริง)
+    </p>
+
+    <div class="account-layout">
+      <!-- สมัครสมาชิก -->
+      <div class="form-card">
+        <h3>สมัครสมาชิกใหม่</h3>
+        <form id="register-form">
+          <label for="reg-name">ชื่อผู้ใช้</label>
+          <input type="text" id="reg-name" required>
+
+          <label for="reg-email">อีเมล</label>
+          <input type="email" id="reg-email" required>
+
+          <label for="reg-password">รหัสผ่าน</label>
+          <input type="password" id="reg-password" minlength="4" required>
+
+          <label for="reg-phone">เบอร์โทรศัพท์</label>
+          <input type="tel" id="reg-phone" placeholder="เช่น 08x-xxx-xxxx">
+
+          <label for="reg-birth">วันเกิด</label>
+          <input type="date" id="reg-birth">
+
+          <label for="reg-address">ที่อยู่สำหรับจัดส่ง</label>
+          <textarea id="reg-address" rows="3"></textarea>
+
+          <button type="submit" class="btn-primary mt-05">สมัครสมาชิก</button>
+        </form>
+        <div id="register-message" class="message"></div>
+      </div>
+
+      <!-- Login -->
+      <div class="form-card">
+        <h3>เข้าสู่ระบบ</h3>
+        <form id="login-form">
+          <label for="login-email">อีเมล</label>
+          <input type="email" id="login-email" required>
+
+          <label for="login-password">รหัสผ่าน</label>
+          <input type="password" id="login-password" required>
+
+          <button type="submit" class="btn-ghost mt-05">Login</button>
+        </form>
+        <div id="login-message" class="message"></div>
+        <div id="user-greeting" class="user-greeting"></div>
+
+        <button id="logout-btn" class="btn-ghost mt-1 small">
+          Logout
+        </button>
+
+        <p class="about-text mt-1">
+          เมื่อล็อกอินสำเร็จ สามารถไปดูข้อมูลส่วนตัวได้ที่หน้า
+          <a href="account.html" class="contact-highlight">“ข้อมูลส่วนตัว”</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Dark Pages – Demo Only
+  </footer>
+</body>
+</html>
